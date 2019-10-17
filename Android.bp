@@ -50,7 +50,8 @@ LIBUNWIND_CPPFLAGS = [
 
 cc_library_static {
     name: "libunwind_llvm",
-    sdclang: true,
+    // Disable sdclang: TODO(b/142476859)
+    sdclang: false,
     sdk_version: "21",
     vendor_available: true,
     recovery_available: true,
